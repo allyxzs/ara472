@@ -1,0 +1,10 @@
+node_modules/
+dist/
+build/
+coverage/
+# O cofre real nunca entra no git — só o envelope da demo, de senha pública.
+cofre-472.json
+cofre*.json
+!exemplo/cofre-demo.json
+*.tmp-472-*
+.DS_Store

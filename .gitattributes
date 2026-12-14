@@ -1,0 +1,2 @@
+*.ts linguist-language=TypeScript
+bin/ara472 linguist-language=TypeScript

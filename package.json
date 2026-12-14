@@ -1,0 +1,1 @@
+{"description":"Diário de notas cifrado localmente (AES-256-GCM + scrypt), sem mandar nada para a nuvem.","engines":{"node":">=22.18"},"license":"MIT","name":"ara472-cofre-de-notas","private":true,"scripts":{"demo":"node src/main.ts demo","grafico":"node src/main.ts grafico","serve":"node src/main.ts serve","test":"node --test tests/*.test.ts"},"type":"module","version":"1.0.0"}
